@@ -6,8 +6,8 @@ Aplikasi ini akan mengelola data sederhana: **Users** (Nama dan Email).
 
 Ada dua fitur utama:
 
-1.  **Validasi (Server-Side):** Mencegah input kosong atau format email yang salah di _Controller_.
-2.  **Bootstrap 5:** Mempercantik tampilan tabel, form, dan tombol di _View_.
+1. **Validasi (Server-Side):** Mencegah input kosong atau format email yang salah di _Controller_.
+2. **Bootstrap 5:** Mempercantik tampilan tabel, form, dan tombol di _View_.
 
 Jalankan query SQL ini di pgAdmin atau terminal MySQL Anda untuk membuat tabel:
 
