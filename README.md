@@ -18,3 +18,6 @@ Jalankan query SQL ini di pgAdmin atau terminal MySQL Anda untuk membuat tabel:
     );
 
     INSERT INTO users (name, email) VALUES ('Budi', 'budi@example.com');
+
+
+This is a test text.
